@@ -34,3 +34,7 @@ The app isn't notarized yet, so macOS warns the first time:
 4. Or run `xattr -cr /Applications/NotchPro.app` in Terminal.
 
 Allow Calendar, Reminders and Spotify/Music when macOS asks.
+
+## What goes online
+
+Weather (the city you search, to Open-Meteo), a public model price table once a day for the Agents tab's cost estimates, and cursor.com only if you click **Connect Cursor**. The Agents tab reads Claude Code and Codex logs for token counts and timestamps only, never your prompts or code. No account, no analytics.
